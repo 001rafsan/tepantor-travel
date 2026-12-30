@@ -2,7 +2,7 @@
 export const site = {
   name: "Tepantor",
   tagline: "Flights, hotels, holidays and visas from Bangladesh",
-  url: "https://tepantor.example",
+  url: process.env.NEXT_PUBLIC_SITE ?? "https://tepantor.example",
   /** Shows the small "sample fares" note. Turn off once a live fare API is connected. */
   demo: true,
   phone: "09600 000 000",

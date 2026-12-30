@@ -35,7 +35,7 @@ export function Runway() {
                 <Photo name={p.photo} sizes="400px" className="size-full rounded-[20px]" />
                 <div data-soft className="absolute inset-0 overflow-hidden rounded-[20px] opacity-0"><div className="size-full scale-110 bg-cover bg-center" style={{ backgroundImage: `url(${photos[p.photo].tiny})` }} /></div>
                 <div data-veil className="absolute inset-0 rounded-[20px] bg-white opacity-0" />
-                <div aria-hidden="true" className="absolute -bottom-6 left-[4%] h-8 w-[92%] bg-[url(/fx/floor.webp)] bg-[length:100%_100%]" />
+                <div aria-hidden="true" className="absolute -bottom-6 left-[4%] h-8 w-[92%] bg-[url(../public/fx/floor.webp)] bg-[length:100%_100%]" />
               </div>
             ))}
           </div>

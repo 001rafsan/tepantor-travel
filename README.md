@@ -1,5 +1,7 @@
 # Tepantor: travel agency website
 
+Live demo: https://001rafsan.github.io/tepantor-travel/
+
 Flight, hotel, holiday, visa, shop, gift card, shob ek jaygay. "Tepantor" ekta placeholder nam.
 
 ## Chalano
@@ -12,6 +14,17 @@ npm start
 ```
 
 Node 20 ba tar upore lagbe.
+
+## GitHub e live kora
+
+GitHub Pages e kono server nei, tai site ta age plain file e lekha hoy. `main` branch e code, `gh-pages` branch e ready file.
+
+```bash
+node scripts/pages.mjs      # "out" folder e puro site (age npm run dev bondho korun)
+bash scripts/publish.sh     # out folder ta gh-pages branch e pathay
+```
+
+Onno thikanay nile `OWNER=... REPO=... node scripts/pages.mjs`.
 
 ## Kon page e ki ache
 

@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
   description: "Search flights, book hotels, join a holiday and get your visa done, from Dhaka, Chattogram and Sylhet. Pay with bKash, Nagad or card.",
+  // GitHub Pages reads robots.txt only at the top of the domain, so the page itself has to say it as well.
+  robots: site.demo ? { index: false, follow: false } : undefined,
   openGraph: { type: "website", siteName: site.name, images: ["/photos/hero-1600.webp"] },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0c1222" };

@@ -32,7 +32,7 @@ function Cards({ list }: { list: Holiday[] }) {
           {list.map((h, i) => (
             <article key={h.slug} onClick={() => i !== front && show(i)} className="absolute left-1/2 top-1 h-[calc(100%-70px)] w-[min(76vw,360px)] overflow-hidden rounded-[22px] bg-ink text-white shadow-[0_30px_50px_-24px_rgba(12,18,34,.55)] will-change-transform">
               <Photo name={h.photo} sizes="400px" className="absolute! inset-0" />
-              <div className="absolute inset-0 bg-[url(/fx/foot.webp)] bg-[length:100%_100%]" />
+              <div className="absolute inset-0 bg-[url(../public/fx/foot.webp)] bg-[length:100%_100%]" />
               <div className="absolute inset-x-0 bottom-0 p-5">
                 <div className="flex items-end justify-between gap-3"><h3 className="text-[25px] leading-[1.08]!">{h.name}</h3></div>
                 <p className="num mt-2 font-medium">{h.days} days, {taka(h.price)}</p>

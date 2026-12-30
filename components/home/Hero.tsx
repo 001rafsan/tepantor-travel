@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { SearchBox } from "@/components/search/SearchBox";
 import { airport } from "@/lib/places";
 import { photos } from "@/lib/photos";
+import { base } from "@/lib/base";
 const Sky = dynamic(() => import("@/components/three/Sky"), { ssr: false });
 
 const places = ["Kathmandu", "Bangkok", "Cox's Bazar", "Istanbul", "Makkah", "Bali", "Singapore", "London"];
@@ -47,7 +48,7 @@ export function Hero() {
           <div className="absolute inset-0" style={{ zIndex: front ? 3 : 1 }}>{fly && <Sky progress={progress} onClear={setFront} />}</div>
           <div ref={peak} className="hero-peak absolute z-2 will-change-transform">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/photos/hero-front-1600.webp" srcSet="/photos/hero-front-1600.webp 1600w, /photos/hero-front-2560.webp 2560w" sizes="(max-width: 900px) 1200px, 100vw" width={p?.w ?? 3} height={p?.h ?? 2} alt={p?.alt ?? ""} fetchPriority="high" className="h-auto w-full max-w-none" />
+            <img src={`${base}/photos/hero-front-1600.webp`} srcSet={`${base}/photos/hero-front-1600.webp 1600w, ${base}/photos/hero-front-2560.webp 2560w`} sizes="(max-width: 900px) 1200px, 100vw" width={p?.w ?? 3} height={p?.h ?? 2} alt={p?.alt ?? ""} fetchPriority="high" className="h-auto w-full max-w-none" />
           </div>
           <div ref={veil} aria-hidden="true" className="absolute inset-0 z-4 bg-[linear-gradient(to_top,#fff_18%,rgba(255,255,255,.88)_44%,rgba(255,255,255,0)_100%)] opacity-0" />
         </div>

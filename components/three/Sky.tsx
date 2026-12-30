@@ -4,6 +4,7 @@ import * as THREE from "three";
 import { makePlane } from "./plane";
 import { skyLight } from "./skylight";
 import { stage } from "./stage";
+import { base } from "@/lib/base";
 
 /**
  * The hero flight. The airliner climbs out from behind the ridge, holds beside the headline,
@@ -33,7 +34,7 @@ export default function Sky({ progress, onClear }: { progress: React.RefObject<n
 
     // Near clouds only: they rise over the camera as you scroll, until the page is white. Far ones are plain images behind the canvas.
     const puffs: { m: THREE.Sprite; z: number; x: number; y: number }[] = [];
-    const { map: tex, done } = st.texture("/tex/puffs.webp", true); st.wait(done.then(() => {
+    const { map: tex, done } = st.texture(`${base}/tex/puffs.webp`, true); st.wait(done.then(() => {
       if (dead) return;
       for (let i = 0; i < 9; i++) {
         const map = tex.clone(); map.repeat.set(0.5, 0.5); map.offset.set((i % 2) * 0.5, i % 4 < 2 ? 0.5 : 0); map.needsUpdate = true;

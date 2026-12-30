@@ -5,6 +5,7 @@ import { airport, type Airport } from "@/lib/places";
 import { makePlane } from "./plane";
 import { skyLight } from "./skylight";
 import { stage } from "./stage";
+import { base } from "@/lib/base";
 
 const at = (p: { lat: number; lon: number }, r = 1) => { const a = (p.lat * Math.PI) / 180, o = (p.lon * Math.PI) / 180; return new THREE.Vector3(Math.cos(a) * Math.sin(o) * r, Math.sin(a) * r, Math.cos(a) * Math.cos(o) * r); };
 class Arc extends THREE.Curve<THREE.Vector3> {
@@ -27,7 +28,7 @@ export default function Globe({ codes, active }: { codes: string[]; active: numb
     const { scene, camera, calm } = st; camera.position.set(0, 0, 4.5);
     scene.environment = skyLight([[0, "#ffffff"], [0.5, "#dfeaf6"], [1, "#9db4cc"]]); scene.environmentIntensity = 0.7;
     const sun = new THREE.DirectionalLight("#fff6e8", 2.7); sun.position.set(-3, 3.2, 4); scene.add(sun); scene.add(earth);
-    const tex = (n: string, color = false) => { const x = st.texture(`/tex/${n}.webp`, color).map; x.anisotropy = 8; return x; };
+    const tex = (n: string, color = false) => { const x = st.texture(`${base}/tex/${n}.webp`, color).map; x.anisotropy = 8; return x; };
     const ball = new THREE.SphereGeometry(1, 96, 64); ball.rotateY(-Math.PI / 2);
     earth.add(new THREE.Mesh(ball, new THREE.MeshStandardMaterial({ map: tex("earth", true), roughnessMap: tex("earth-rough"), roughness: 0.95, bumpMap: tex("earth-bump"), bumpScale: 2.2, metalness: 0 })));
     const sky = new THREE.Mesh(ball, new THREE.MeshStandardMaterial({ color: "#fff", alphaMap: tex("earth-clouds"), transparent: true, depthWrite: false, opacity: 0.5, roughness: 1 })); sky.scale.setScalar(1.012); earth.add(sky);

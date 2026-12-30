@@ -7,10 +7,11 @@ import { Dialog } from "@/components/ui/Dialog";
 import { cx, plural, taka } from "@/lib/format";
 import { products, type Product } from "@/lib/shop";
 import { say, set, useStore } from "@/lib/store";
+import { base } from "@/lib/base";
 const Turntable = dynamic(() => import("@/components/three/Turntable"), { ssr: false });
 const groups = ["All", "Bags", "On the plane", "Power and data"], put = (slug: string, d: number) => set((s) => { const n = Math.max(0, Math.min(9, (s.cart[slug] ?? 0) + d)), cart = { ...s.cart, [slug]: n }; if (!n) delete cart[slug]; return { cart }; });
 // eslint-disable-next-line @next/next/no-img-element
-export const Good = ({ slug, className }: { slug: string; className?: string }) => <img src={`/goods/${slug}.webp`} width={720} height={720} alt={products.find((p) => p.slug === slug)?.name ?? ""} loading="lazy" className={className} />;
+export const Good = ({ slug, className }: { slug: string; className?: string }) => <img src={`${base}/goods/${slug}.webp`} width={720} height={720} alt={products.find((p) => p.slug === slug)?.name ?? ""} loading="lazy" className={className} />;
 
 export function Shop() {
   const params = useSearchParams(), router = useRouter(), cart = useStore((s) => s.cart), [g, setG] = useState("All"), [look, setLook] = useState<Product | null>(null), [bag, setBag] = useState(false);
