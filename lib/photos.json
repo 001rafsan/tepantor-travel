@@ -1,0 +1,736 @@
+{
+ "dusk": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#081828",
+  "tiny": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoUAA0APu1mqk4ppaOiMAgBMB2JYgCxDIpJ/gPI52Q26eKVR+AA950vzx4HcyeOkbkEWKshNAAEIlIxrtffunx1AnousXjzezeCIWY/Ns6btmyYDsAJAAAA",
+  "alt": "Machapuchare in silhouette at sunrise",
+  "title": "Machapuchare Himal-3797",
+  "by": "Bijay Chaurasia",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Machapuchare_Himal-3797.jpg"
+ },
+ "peaks": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#e8e8f8",
+  "tiny": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZgCdABmCn+mcENkBsr8AAAD+yO4B+j7pPPa8AFQo6d6QybHs8bjgXgdm8ilpPdOGgIRsOy8U7un5soo1WrrnUrBawciFpzVZiEesAf0gz10fYsTr2hmeDUxOk2SZYktlvBDwAAA=",
+  "alt": "Ama Dablam and the Khumbu valley under broken cloud",
+  "title": "Himalayas, Ama Dablam, Nepal",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg"
+ },
+ "hero": {
+  "w": 3840,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600,
+   2560
+  ],
+  "tone": "#384858",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZACw7BIkSOx3tTWSAP4hQrIfpKEZhrmHv3Ife5DKJQvCOshtIhQuNbTCJLXOFoBj15LUoizUnoXxDqCK8H9AYK+05A/f5uCyd6gAAAA=",
+  "alt": "Ama Dablam rising over a brown valley in the Khumbu, Nepal",
+  "title": "Ama Dablam, Nepal",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ama_Dablam,_Nepal.jpg"
+ },
+ "pokhara": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#284858",
+  "tiny": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoUAA0APu1kqU2ppaQiMAgBMB2JYgCdFQz5/8B3Z84eayIY0A2IAPJNLVQnDU3RPkAC7S5AG6LAdMHYt2oVmu4haCsLM8vETsKiOex/r/nalYJFFZLBECHTkliaNnYL+X5LhrAA",
+  "alt": "The World Peace Pagoda above Phewa lake with the Annapurnas behind",
+  "title": "Sunrise Over Pokhara Peace Pagoda And Annapurna Range",
+  "by": "Megaurab09",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise_Over_Pokhara_Peace_Pagoda_And_Annapurna_Range.jpg"
+ },
+ "sajek": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#98a8b8",
+  "tiny": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoUAA0APu1iqk4ppaQiMAgBMB2JYgCdEf/gO+50sJtZGWAA/mUq3hLTWGGQ9d0OiuIE0AJBCIjj7QTVoQPiRkH8gkVGVgM6BCnb6ry26eU/iB80UFFmIpkMXmxe2A8x87fNuNKLlNT+I5AA",
+  "alt": "A lone tree above the morning mist in Sajek valley",
+  "title": "Of Serene Sajek Valley",
+  "by": "G.B. G.Son",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of_Serene_Sajek_Valley.jpg"
+ },
+ "sundar": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#7898d8",
+  "tiny": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZACdACHwotIcE3T2QAD+0+ai4q+v7UPX9qIGvNbjkaXjNc2kz5fG6FnFg6Tcr5NRBU5J/OPfc1hSUFGxG4ymMQ9wjQaAAAA=",
+  "alt": "A river boat at the edge of the Sundarbans",
+  "title": "Tourist Boat in Sundarbans, West Bengal, India 03",
+  "by": "Kingshuk Mondal",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tourist_Boat_in_Sundarbans,_West_Bengal,_India_03.jpg"
+ },
+ "sundar2": {
+  "w": 1920,
+  "h": 1284,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#a8b8b8",
+  "tiny": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOgAlQxFRO/o5bHwAD+GWFVngL659W+7TVU4ZP41/Ae6+w+6U/D0zQqd5v75LrrbcjTqYBGNfoI84AJOQA5N0IAAA==",
+  "alt": "A man rowing a small wooden boat along the mangroves",
+  "title": "Fisherman in Sundarbans National Park February 2026 by Paramanu Sarkar 02",
+  "by": "Paramanu Sarkar",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fisherman_in_Sundarbans_National_Park_February_2026_by_Paramanu_Sarkar_02.jpg"
+ },
+ "sylhet": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBadA0T6uuYL2/HTiwAA+LNVWmluQJCC6zD0cY9gae/tjeVZITiI4f9gx7YxVq4JmvRcrWJZBheQ9tF4lX+2rcUSp6gfxMZX4xGD3bs9OJmIX6dO9FobyWy3Ysl4UWFBYAAA",
+  "alt": "Shade trees over a tea garden in Sreemangal",
+  "title": "Tea garden , shrimangal",
+  "by": "Asikul Islam Himel",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_garden_,_shrimangal.jpg"
+ },
+ "ktm": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#5878a8",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZACdMoGv/gF+4nAtB9fAAO0EPIABBXjaAYpmGeLK6j4LElFDMjc4lHAWTJ0PgDNPmPcrPTRq5xbM8LRfLLDSpvEXA/B6F40RMZnm5Bp+ijgeMR+EqqYOZtc4H5BglL/JulQA",
+  "alt": "Boudhanath stupa with prayer flags, Kathmandu",
+  "title": "Boudhanath stupa, Kathmandu 01",
+  "by": "Bernard Gagnon",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boudhanath_stupa,_Kathmandu_01.jpg"
+ },
+ "bkk": {
+  "w": 1920,
+  "h": 1281,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JbACdL1ABZtvTMPY3zBcsIi3gAP7ZZNIEBxtWl1Sm8erFNxLTQBwbJ7VTflQxbAgMm44rglSSGzuurvlNZc7G6ompbFaUclgDeU61OAXQENupXdWYA4QwQS7RJIiMPIAAAA==",
+  "alt": "Wat Arun after rain at blue hour, Bangkok",
+  "title": "The sculptures of two mythical giant demons, Thotsakan and Sahatsadecha, guarding the eastern gate of the main chapel of Wat Arun, Bangkok",
+  "by": "BerryJ",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_sculptures_of_two_mythical_giant_demons,_Thotsakan_and_Sahatsadecha,_guarding_the_eastern_gate_of_the_main_chapel_of_Wat_Arun,_Bangkok.jpg"
+ },
+ "phuket": {
+  "w": 1920,
+  "h": 1335,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoUAA4APu1iqU2ppaOiMAgBMB2JQBYhmQBZxGOjtp7PEwHM03sAAM41nMnfsTCNr1weUo45Lrr8SjUJ3wx+vGUw1RwgFpup22KuhhRQa+myz2pJAaPVazCqpjRQDd4aLrwrCBdVzkVcLu43FPA8+8WBaqjX8S63i0Vz2p/ET6gAAA==",
+  "alt": "Limestone cliff over green water in the Phi Phi islands",
+  "title": "144 หมู่ 7 Tambon Ao Nang, Amphoe Mueang Krabi, Chang Wat Krabi 81000, Thailand - panoramio (144)",
+  "by": "Максим Улитин",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:144_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88_7_Tambon_Ao_Nang,_Amphoe_Mueang_Krabi,_Chang_Wat_Krabi_81000,_Thailand_-_panoramio_(144).jpg"
+ },
+ "bali": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#081808",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYgCdMoAB5JqcJLEESwAA/r//W06PkicKzJM35XkBkmD1pZU1EtoXm50yD9/4ZGDZTErUQDqjEeFepI8HRXJhDWSue3Zp9PxF9QV6tuAAAA==",
+  "alt": "Terraced rice fields in Bali",
+  "title": "Bali, Rice fields in the forest, East Bali, Indonesia",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bali,_Rice_fields_in_the_forest,_East_Bali,_Indonesia.jpg"
+ },
+ "room1": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b89888",
+  "tiny": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdMoR3ABMz2m7ajomk0QAA4lB1y+aqr6q7f721e7rt3lwmHfK7RkIXDNealZuj7X4gR5rDU9vatLyC/BTYKn5G5xU3GGUcX0RKwt8KRuxoKd3YQFhilngXQ0UU172E6XoJvzpWzBZslHeQ9DoE4AA=",
+  "alt": "A four-poster bed in a white hotel room",
+  "title": "Canopy bed of Amantaka Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+ },
+ "dubai": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JYwCzgCHgQMXI2iee/WoSoAD+9B9kEvdle8ioVkOTSQ5rrCpbTxrHtWIms+djcV6LnUWfSN0duSU6PeiEDQEhHALPM3DLIb3ksjigvNrfbkggJXAAAA==",
+  "alt": "Downtown Dubai and the Burj Khalifa at night",
+  "title": "Long exposure photo of Burj Khalifa in Dubai at night by Robert Bock, 2016 (Unsplash)",
+  "by": "Robert Bock robertbock",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Long_exposure_photo_of_Burj_Khalifa_in_Dubai_at_night_by_Robert_Bock,_2016_(Unsplash).jpg"
+ },
+ "room2": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#a8a8a8",
+  "tiny": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBYdgoHGoquJzSAA/q9rx0GIWXCOL7i5gicF8x39ZLMlgNg7vfUUGgttfUkYjTInp2mMZqOyb8zhLxjUN/t2yDCXz1sab4BFz05IZZwd/p7QpoAAAA==",
+  "alt": "A sitting corner with a day bed and tall shutters",
+  "title": "Lobby lounge of Amantaka Suite Amantaka luxury Resort & Hotel Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lobby_lounge_of_Amantaka_Suite_Amantaka_luxury_Resort_%26_Hotel_Luang_Prabang_Laos.jpg"
+ },
+ "bhutan": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBdgAgFp0dP1xgAA/uN9mSxMFuHpe9hcezybIPq/Rw6mMci1Y9Fk5v2fAodWLiBRScHdi4amszJ71poSpS+BJ/cPPX7FK7FPBhcsVko/mzVLDAntEhfOSbBy5JIA",
+  "alt": "Paro Taktsang monastery on its cliff, Bhutan",
+  "title": "Bhutan mountains",
+  "by": "Han Minh Chu",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhutan_mountains.jpg"
+ },
+ "pool": {
+  "w": 1920,
+  "h": 1080,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8e8e8",
+  "tiny": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JQBadA+XBUYyvkk7avrlAAP67UFEz8/K/odaDy0uhCT4NVFzT43bzhMsXlmN9VZOI/I9UkGAzDgeb36Fw4cuG/ebS9N0FS2+3wpG+ChzQVsxyuGjWN0MKMguM0HnowQAAAA==",
+  "alt": "A long hotel pool between old trees",
+  "title": "Swimming pool and main building of Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swimming_pool_and_main_building_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+ },
+ "lobby": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#d8a888",
+  "tiny": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoUAA0APu1iqU2ppaQiMAgBMB2JYgCdMoRwACr1z4qaShqO4UCgAAD+a7gbnV40LxOBZIEe4YWGmpiajmwHzvmePHZwq0DSYDa9ZIN7M8pyZ3WO5zZ1S+xS42uRp31N36uBDygpNDgD60rLnsCgCgaY2RS5qCS7Rx7VoAY81YQ209QBmhVNT8OQi4AAAA==",
+  "alt": "A hotel lounge lit in the evening",
+  "title": "Reception lounge at Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reception_lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg"
+ },
+ "coxsun": {
+  "w": 1920,
+  "h": 1279,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#383838",
+  "tiny": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZAC7ICXCcup4Z+m7C4AA2r0cbxUqRgBhEetKREkfHFDK/k+5nLaitQ+ejqq7BM6LwXXEs1Cs8hzyMyg4cwNXKVQh4t8wL6IgAA==",
+  "alt": "People walking on the wet sand at Cox's Bazar at sunset",
+  "title": "Cox's Bazar sea beach 01",
+  "by": "Tanweer Morshed",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cox%27s_Bazar_sea_beach_01.jpg"
+ },
+ "coxs": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#a8b8c8",
+  "tiny": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOgBDdTPLQqL0oAAP6uu4AZ+xyA9DhkGawqPCM0LVWmD96j/uC4LGPX8CtDdY7anCITRzEyURsDvz8AAA==",
+  "alt": "Wooden moon boats on the sand at Cox's Bazar",
+  "title": "Sea Beach View",
+  "by": "Fahimabrar420",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Beach_View.jpg"
+ },
+ "ist": {
+  "w": 1920,
+  "h": 1273,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#6888a8",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOj+ABhFlyytWU1urwHoAD2MB5Spg8m0I7ZaMq0wLFpXMt1qJiCHN+b3tXWKXYEjBW9EeGbj2Dqs2UMiKlUjrTiAtb/+9jwa1dEAAA=",
+  "alt": "Galata tower above the Bosphorus shore, Istanbul",
+  "title": "Galata Kulesi 2018-08-21 13.33.11 1791964275",
+  "by": "Antonina Vyshnevska",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galata_Kulesi_2018-08-21_13.33.11_1791964275.jpg"
+ },
+ "ist2": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#084888",
+  "tiny": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JbACdMoR3ACnd1XydrqMWJpwAAP7i7FTKZdQDvRFkGSYfTJqwJCmWcaYgW1n67+bPNR5Q3ahT7JySmefDUoeodA5MW+yh55jIsUcH+wNNGbyvcj9tAJW+tQAAAA==",
+  "alt": "Galata tower and Suleymaniye mosque at night",
+  "title": "Galata Kulesi 2022-11-02 18.55.03 1792074651",
+  "by": "Ahmetyi1maz",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galata_Kulesi_2022-11-02_18.55.03_1792074651.jpg"
+ },
+ "kul": {
+  "w": 1920,
+  "h": 1825,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#5888b8",
+  "tiny": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQBACdASoUABMAPu1oqk+ppiOiKA1RMB2JYgCsG1/lAAA6VQWUgnDyI86EF1NyAADli8rANg1BDMYUgDdJ+BBX3Ir3LEESuFS8QPV1sT6+MC+2Ch6TNRNVBf02bPTDgQI53gS2GiC+WRMBs7dF/8fJth1DgnlI8NYoAAAA",
+  "alt": "The Petronas Towers in Kuala Lumpur",
+  "title": "2016 Kuala Lumpur, Petronas Towers (26)",
+  "by": "Marcin Konsek",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Petronas_Towers_(26).jpg"
+ },
+ "pool2": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#c8c8c8",
+  "tiny": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JYwDE2YxiymYetlBKmMn8AAD+kWWtROzUV2FtEdl35bcldbYm3cuM5FIy7yr8ChGXMB898PiwTerqmeXrQ5YpX2C/Yu5+UsHv18K533vlST8rSvk06kJJtwMduO3gZ2x/BYnEcJ6fEZgfw4qusAAA",
+  "alt": "A villa pool with stone edges",
+  "title": "Swimming pool of Khan Pool Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swimming_pool_of_Khan_Pool_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+ },
+ "lobby2": {
+  "w": 1920,
+  "h": 1212,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080818",
+  "tiny": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JbACdMoMYNcBhZmmAAO9QDMJuKJXiiYAA/qodEkKv73X/6XaTjtDfAs3kPRcRqlQBozhlq0Fm7rjlBOOiQPa+deKadMlpmPJmtbiBRrkAADVnZqMdzu3cH3bT5npiNDNdgvryKxMIy0p+yds3VSwHsCGsYMJ1SQ9GBPc7EJZ72ZyIHuvHIUtfmAAAAA==",
+  "alt": "A hotel hall seen through blue columns at dusk",
+  "title": "Entrance lobby of Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg"
+ },
+ "makkah": {
+  "w": 1920,
+  "h": 1177,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#c8a898",
+  "tiny": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoUAAwAPu1iqU2ppaOiMAgBMB2JYwCdAB5T62e9KKIv0IAA/o07T6GlKqSZSaUZHx+euF9RgCDLpxgn6jTqIs3tzDj+QeWnyvHIu3++Xx4l4SYPiyePBE6XeY3nN6+zgAA=",
+  "alt": "The Kaaba and Masjid al-Haram at dusk, Makkah",
+  "title": "Kaaba Al-Musharrafah",
+  "by": "LaachirDeeper",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaaba_Al-Musharrafah.jpg"
+ },
+ "london": {
+  "w": 1920,
+  "h": 1323,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#5888c8",
+  "tiny": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoUAA4APu1iqU2ppaOiMAgBMB2JbACdLwGUAAwFK/LV2LUGrFcAAN02QsR31DdKnwaT4V0BQadN/xtJDRZUgcuarpAL2Z+86kHuK9BZvdeRGKRKfmL89qNExiS7M9g3w2BnAdbrjdWbQowwp6JrpBquqlF9yCBAAAA=",
+  "alt": "Tower Bridge in afternoon light, London",
+  "title": "Tower Bridge 2023 3",
+  "by": "kallerna",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_2023_3.jpg"
+ },
+ "madinah": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b8c8e8",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdACHmll2G9lb+0nnGAAD+CgWNRIsZZtbBJ35O+Awvz1EUGm5l4xa42dD2h3bzG+iJb6OqE2jSLsbXnoq01JL9+HTEw0GX9lnXT/B2hYldXDpyAZ+0N+ud5FG3WgMaSLXvVYNSoAAA",
+  "alt": "Shade umbrellas in the courtyard of Al-Masjid an-Nabawi, Madinah",
+  "title": "Masjid Nabawi (Umroh Ramadhan 2023)-2",
+  "by": "Indonesiagood",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_(Umroh_Ramadhan_2023)-2.jpg"
+ },
+ "swiss": {
+  "w": 1920,
+  "h": 1281,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#c8b8b8",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JYgC06CPgV4X1nUc1sAxp5AAA3mUsIDJWko/lfAJJPACrwfTWZ+24RZIb6lX8e4WWQip95ufPEoHVXFbGYyWluDfq84OxJg/pZLqKOpVAAA==",
+  "alt": "Lauterbrunnen valley after rain, Switzerland",
+  "title": "1 lauterbrunnen valley 2012",
+  "by": "chensiyuan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_lauterbrunnen_valley_2012.jpg"
+ },
+ "swiss2": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwAwCdASoUAA0APu1iqk2ppaQiMAgBMB2JbACsFkAAHxrQNVRMAAD+ux1RLlOuexd9vwiDcU8gO0gLna+ihnNQo3SFmdVMaIcH3LIEAF7bI3jQ8j43PtNVyC3t8FXNhR7hqvMymFAr+dl2hRvhnhug/pjH+N/6JJ5Nz2nuKDgvzVM1haDcj/jwAAA=",
+  "alt": "Spring meadow under the cliffs of Lauterbrunnen",
+  "title": "A beautiful morning view from Lauterbrunnen, Switzerland",
+  "by": "Vavaloin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_beautiful_morning_view_from_Lauterbrunnen,_Switzerland.jpg"
+ },
+ "cairo": {
+  "w": 1920,
+  "h": 1276,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#a8c8e8",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JaACdMoMYAEmmBsf+CdG4SnbAAP6QQ6dwYiXOy5tqaKD2rTR4Z1ldhYTjCLOOis8TfWfx+cCbrAz1iNXILOKzu9zIJOBvlh1ioxB9dvUAAA==",
+  "alt": "The pyramids of Giza",
+  "title": "All Gizah Pyramids",
+  "by": "Ricardo Liberato",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+ },
+ "wing": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#081828",
+  "tiny": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZgCdACHon4HTg0c4lAD+JpZjIS2o5Hg3h33iK3O9o2dh+bvXTuLn10KSvZfIFfTAsluICVF3GZoaJbI5p1zeWbtF/2UrdGYjymOQi4AAAA==",
+  "alt": "View past an aircraft wing over a city",
+  "title": "2016-08 Paris Montreal flight 22",
+  "by": "0x010C",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016-08_Paris_Montreal_flight_22.jpg"
+ },
+ "clouds": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#8898a8",
+  "tiny": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOmUABpdG44hWAAymG/ZIfpWHlemw1RNTDkLWTduzVZajw3CyAe/QAAAA==",
+  "alt": "Cloud tops seen from a plane",
+  "title": "2016-08 Paris Montreal flight 16",
+  "by": "0x010C",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016-08_Paris_Montreal_flight_16.jpg"
+ },
+ "beachres": {
+  "w": 1920,
+  "h": 1137,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwAwCdASoUAAwAPu1iqU2ppaOiMAgBMB2JQBZwBDvWQqGrTL58AAD+6uz7EeqS98qlF8eEcnJzWwVnE6dbLa8XsFaPlJOhGNTYsiUghJSNjiH1bPZIJF4PntGen4X/8wtU5k8sP4YutRMvrojtuGxLGcdtnoiZoAAAAA==",
+  "alt": "A resort with thatched roofs and a pool at dusk",
+  "title": "Seri Chenang Resort Aerial View",
+  "by": "David Chong",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Seri_Chenang_Resort_Aerial_View.jpg"
+ },
+ "palms": {
+  "w": 1920,
+  "h": 1338,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b8c8e8",
+  "tiny": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoUAA4APu1iqU2ppaOiMAgBMB2JaACdMoM20EB23GmF1470TKAA/o+tDk1L5L6bTXJ7tMKv1/NXX0oYnn8MatJ8q+ehM9niM5nTM5GzNELCUGVyZd0pIvwsmCKMF5kck5o3e8GpUGTH4PwumeoDxAjUzSrKhyRAJaQK4tB/BYAAAA==",
+  "alt": "Beach cottages behind tall palms",
+  "title": "2016 Prowincja Krabi, Ko Lanta Yai, Lanta Green Garden Resort (01)",
+  "by": "Marcin Konsek",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Prowincja_Krabi,_Ko_Lanta_Yai,_Lanta_Green_Garden_Resort_(01).jpg"
+ },
+ "room3": {
+  "w": 1920,
+  "h": 1281,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#b8a898",
+  "tiny": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBYhjgBgVAJ2YinKzDQAAP6UzDP8fKmzPPInx198xfbCtwli44bgR7qsZFGPI8t/EhY7SrRBDaACB4kEJ0uylOilpA3NUieVmEwxM1whTm3b8jtTmxPhY6XfNLcMnNnopKSGLaf0ViwAAAA=",
+  "alt": "A bright hotel room with a sitting area by the window",
+  "title": "Caravelle Saigon - Signature Studio Room",
+  "by": "BaonguyenCaravelas",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caravelle_Saigon_-_Signature_Studio_Room.jpg"
+ },
+ "maldives": {
+  "w": 1920,
+  "h": 1007,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#78b8e8",
+  "tiny": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoUAAoAPu1iqU2ppaOiMAgBMB2JZACw7CPznvn5cwIAAPec+69+zURpMlmoWQk/Qw3D+1Ffjb1P8esz+cxFugnfg1Cl2hqpoGXp40D0NAH4TJiBB3iCJcuAAAA=",
+  "alt": "Water villas over a turquoise lagoon in the Maldives",
+  "title": "Water Bungalows - Rannalhi, Maldives - 2016",
+  "by": "Saumesh Kumar",
+  "lic": "CC0",
+  "licUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_Bungalows_-_Rannalhi,_Maldives_-_2016.jpg"
+ },
+ "lagoon": {
+  "w": 1920,
+  "h": 957,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#182838",
+  "tiny": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAAoAPu1iqk2ppaQiMAgBMB2JQBadA4WifmVw/G6uXSAA+/wCrelwgau9xe8FB+xyHs4mnMC3bPcgwZ8OvrcKWYbsvy6vpPUnpACyPXRLyD1fgsY6vAAA",
+  "alt": "A Maldivian resort island and its villas from the air",
+  "title": "Aerial shot of a small island on a coral reef in the Maldives",
+  "by": "Dr. Ondřej Havelka (cestovatel)",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_shot_of_a_small_island_on_a_coral_reef_in_the_Maldives.jpg"
+ },
+ "sin": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#182838",
+  "tiny": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZACdMoAC+2yiCTOQ0urQAPJobzsVoj9AfvZ5r52z3N7F+eI76NknZYwYdGsZK8OaTfpKnY2H8u8IYFKEycoUoHJ4TGCzQmosqPwZ7nPMJ+UkifUzzs9U4LWoXCwA",
+  "alt": "Marina Bay at blue hour from above, Singapore",
+  "title": "Skylines of the Central Business District, Singapore at dusk",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Central_Business_District,_Singapore_at_dusk.jpg"
+ },
+ "ratargul": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JYgAAYbVvZ6Wa0wAA+EWKxwi+eeOQHH3t2dJ73pjFPaMJIx9cZitP9xFUYWZavJTJycstzdUhEncGlX4X2+5vBzAbR6q0XDXnTTuEiLELXVrIaJl3cbNMgF3Bhv/vjZinio/qmZEzsAAA",
+  "alt": "The bow of a small boat in Ratargul swamp forest",
+  "title": "Ratargul Trees 01",
+  "by": "Ahnaf Tahmid Manan",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratargul_Trees_01.jpg"
+ },
+ "kashmir": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#080808",
+  "tiny": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOgBH/BW5+jpa/AtA9gAPzYxc0ddZcXPl6VG4amJ6oKr0J2UeWCtNw9H/JHZiw+tqx18ozUW4DcNbTBNWQBDKAQ8gbBVHgTOQQwVeVEAHk3d/TXdjuAAAA=",
+  "alt": "The Lidder river running through Pahalgam, Kashmir",
+  "title": "Lidder at Pahalgam",
+  "by": "Slyronit",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidder_at_Pahalgam.jpg"
+ },
+ "kashsnow": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#e8e8e8",
+  "tiny": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQAAHkZS7wlql5gCNFAAA/uq9h4ByFbMH41ElfL3f9un0JXA6XHD2JuJ+iZCxUfBWckgE01011XAcIK16RmqCv1TnPslKwoaU6MBRg/ESmdsYAAA=",
+  "alt": "A man leading a horse over snow in Kashmir",
+  "title": "Man with horse, Aru Valley, Pahalgam, India",
+  "by": "Ahanger HOBO",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Man_with_horse,_Aru_Valley,_Pahalgam,_India.jpg"
+ },
+ "bandarban": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "tone": "#f8f8f8",
+  "tiny": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7ABSkfrHrlBL6fCpgAMoLbpH8gSeyXbv1L/cvBsxhuG9fq1zEqwEhGWq2K+fffue2zpsjnM0SsVtuuaiV4WRrVt1STYi1wRhFKT9drp2m86mpRDn6GiRZk2pAAAA=",
+  "alt": "Layered rock walls along a stream in the Bandarban hills",
+  "title": "Bandarban Landscape 38",
+  "by": "IqbalHossain",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bandarban_Landscape_38.jpg"
+ }
+}
